@@ -1,0 +1,31 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+
+body {
+font-family: "Poppins", Arial, sans-serif;
+background-color: #f5f5f5;
+color: #333;
+line-height: 1.6;
+}
+
+
+img {
+max-width: 100%;
+display: block;
+}
+
+
+/* UTILITIES */
+.container {
+max-width: 1200px;
+margin: auto;
+}
+
+
+.text-center {
+text-align: center;
+}

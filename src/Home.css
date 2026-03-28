@@ -1,0 +1,25 @@
+.carousel-item{
+    height: 90.5vh;
+}
+.carousel-caption{
+    top: 55%;
+    transform: translateY(-50%);
+    font-size: 25px;
+}
+.image{
+    height: 100vh;
+}
+.carousel-caption p{
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+   
+}
+.carousel-caption h5{
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    
+}

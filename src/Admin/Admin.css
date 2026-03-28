@@ -1,0 +1,84 @@
+.admin-page {
+  min-height: 100vh;
+  padding: 30px;
+  background: #f4f7fb;
+}
+
+.admin-page h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.admin-form {
+  max-width: 400px;
+  margin: 0 auto 40px;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.admin-form h2 {
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.admin-form input,
+.admin-form textarea {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.admin-form textarea {
+  min-height: 80px;
+}
+
+.admin-form button {
+  width: 100%;
+  padding: 10px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.admin-form button:hover {
+  background: #0056b3;
+}
+
+.admin-list {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.admin-room-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.admin-room-card h3 {
+  margin: 0 0 5px;
+}
+
+.admin-room-card button {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.admin-room-card button:hover {
+  background: #b02a37;
+}
